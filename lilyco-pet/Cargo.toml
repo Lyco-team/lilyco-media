@@ -12,7 +12,7 @@ path = "src/main.rs"
 
 [dependencies]
 # default-features = false → headless（CLI + MCP），桌宠前端进程 / 嵌入式陪伴设备都可挂
-lilyco = { git = "https://github.com/lilyco-42/lilyco.git", default-features = false }
+lilyco = { version = "0.3.1", default-features = false }
 serde_json = "1"
 # EdgeTTS：对齐 lly 的成熟方案（msedge-tts 处理 Sec-MS-GEC DRM 时钟 / WSS 握手，
 # 纯 rustls TLS，无 openssl 系统依赖）。rustls 0.23 需要进程级默认 CryptoProvider。
